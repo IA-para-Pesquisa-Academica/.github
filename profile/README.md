@@ -4,9 +4,8 @@ Letramento sobre o uso de inteligência artificial no contexto acadêmico.
 
 A pergunta que organiza tudo aqui não é se um modelo de linguagem ajuda na
 pesquisa — ajuda. É **o que, exatamente, você ainda precisa conferir depois que
-ele responde**, e qual o tamanho do erro quando ninguém confere. Cada coisa
-publicada nesta organização responde a alguma parte disso, com dado de bancada
-e número medido, não com lista de prompts.
+ele responde**, e qual o tamanho do erro quando ninguém confere. Neste projeto 
+tentamos prover ferramentas e estratégias para auxiliar neste processo.
 
 ### Ferramentas gratuitas
 
