@@ -18,13 +18,10 @@ tentamos prover ferramentas e estratégias para auxiliar neste processo.
 
 A ferramenta roda inteira no navegador. Sem servidor, sem cadastro, sem
 analytics: o texto é montado na máquina de quem preenche e o arquivo é gerado
-ali.
-
-Isso é regra conferida por código, não promessa de página. Título do projeto,
-orientação, agência e número de processo são conteúdo sob sigilo pelo art. 7º
-da Portaria CNPq nº 3.004/2026 — então os arquivos do gerador não podem conter
-`fetch`, `XMLHttpRequest`, `sendBeacon` nem `WebSocket`, nem para a própria
-origem, e a publicação é bloqueada se algum aparecer.
+ali. Nenhuma LLM é usada, inclusive, e toda a geração da declaração é feita por 
+algoritmos simples, apenas concatenando textos a partir de regras pré-definidas (o que é um pouco irônico
+para um projeto com "IA" no nome, eu admito 😅). Por outro lado, isso torna qualquer envio de dados para servidores
+externos desnecessário.
 
 ### O livro
 
