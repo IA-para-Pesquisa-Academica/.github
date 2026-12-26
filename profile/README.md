@@ -28,16 +28,10 @@ origem, e a publicação é bloqueada se algum aparecer.
 
 ### O livro
 
-**Introdução à Pesquisa Científica Assistida por IA** — quatorze capítulos e
-dois apêndices sobre o uso auditável de modelos de linguagem na pesquisa, da
+**Introdução à Pesquisa Científica Assistida por IA** — Planejamos 
+quatorze capítulos e dois apêndices sobre o uso auditável de modelos de linguagem na pesquisa, da
 busca bibliográfica à submissão de projeto, passando por bioestatística,
-figuras, detecção de fraude e agentes de código.
-
-Todo número impresso no livro é calculado em tempo de compilação, em R, a
-partir dos dados que o texto discute: não há valor digitado à mão em nenhuma
-tabela. Os quatro capítulos da Starter mostram, cada um, um erro que passa
-despercebido — a concordância que parece análise, o ΔΔC_t que roda certo e dá o
-número errado, e o eixo truncado que transforma 2,3× em 8×.
+figuras, detecção de fraude e agentes de código. 
 
 ### Onde mais
 
