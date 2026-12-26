@@ -12,7 +12,7 @@ e número medido, não com lista de prompts.
 
 | | |
 | --- | --- |
-| **[Gerador de declaração de uso de IA](https://ia-para-pesquisa-academica.github.io/Gerador-de-declaracao-de-uso-de-IA/declaracao-ia/)** | Monta a declaração exigida pela Portaria CNPq nº 3.004/2026 (art. 4º) e pela Portaria CAPES nº 494/2026 (arts. 14 e 32), com cada atestado ancorado no dispositivo que o exige. Saída em texto, Markdown ou Word. |
+| **[Gerador de declaração de uso de IA](https://ia-para-pesquisa-academica.github.io/Gerador-de-declaracao-de-uso-de-IA/)** | Monta a declaração exigida pela Portaria CNPq nº 3.004/2026 (art. 4º) e pela Portaria CAPES nº 494/2026 (arts. 14 e 32), com cada atestado ancorado no dispositivo que o exige. Saída em texto, Markdown ou Word. |
 | **[Livro — edição Starter](https://ia-para-pesquisa-academica.github.io/Ebook-Introducao-a-Pesquisa-Cientifica-Assistida-por-IA-Starter/)** | Quatro capítulos completos de *Introdução à Pesquisa Científica Assistida por IA*, de graça, em HTML. Capítulos inteiros, não resumos. |
 
 ### O gerador não envia nada a lugar nenhum
